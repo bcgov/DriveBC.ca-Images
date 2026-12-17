@@ -2,7 +2,7 @@ fastapi==0.166.0
 uvicorn==0.56.0
 python-multipart==0.0.34
 pillow==13.0.0
-prometheus_fastapi_instrumentator==8.1.0
+prometheus_fastapi_instrumentator==8.1.1
 aio_pika==10.2.3
 sqlalchemy==2.1.10
 pyodbc==5.5.0
